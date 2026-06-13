@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>김태민 | Portfolio</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Segoe UI", sans-serif;
+    }
+
+    body {
+        background: linear-gradient(135deg, #0f172a, #1e293b);
+        color: white;
+        line-height: 1.6;
+    }
+
+    header {
+        text-align: center;
+        padding: 80px 20px;
+    }
+
+    .profile-img {
+        width: 180px;
+        height: 180px;
+        border-radius: 50%;
+        background: linear-gradient(45deg, #38bdf8, #818cf8);
+        margin: 0 auto 25px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 60px;
+        font-weight: bold;
+    }
+
+    h1 {
+        font-size: 3rem;
+        margin-bottom: 10px;
+    }
+
+    .subtitle {
+        color: #94a3b8;
+        font-size: 1.2rem;
+    }
+
+    section {
+        max-width: 1000px;
+        margin: 50px auto;
+        padding: 0 20px;
+    }
+
+    .card {
+        background: rgba(255,255,255,0.08);
+        backdrop-filter: blur(10px);
+        padding: 25px;
+        border-radius: 15px;
+        margin-top: 20px;
+    }
+
+    h2 {
+        color: #38bdf8;
+        margin-bottom: 15px;
+    }
+
+    .skills {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .skill {
+        background: #38bdf8;
+        color: #0f172a;
+        padding: 8px 15px;
+        border-radius: 30px;
+        font-weight: bold;
+    }
+
+    .project {
+        margin-bottom: 20px;
+        padding: 15px;
+        background: rgba(255,255,255,0.05);
+        border-radius: 10px;
+    }
+
+    footer {
+        text-align: center;
+        padding: 40px;
+        color: #94a3b8;
+    }
+
+    a {
+        color: #38bdf8;
+        text-decoration: none;
+    }
+
+    a:hover {
+        text-decoration: underline;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="profile-img">김</div>
+    <h1>김태민</h1>
+    <p class="subtitle">
+        AI 개발자 · 웹 프로그래머 · 문제 해결사
+    </p>
+</header>
+
+<section>
+    <div class="card">
+        <h2>👋 소개</h2>
+        <p>
+            안녕하세요! 저는 김태민입니다.
+            인공지능과 웹 개발에 관심이 많은 개발자이며,
+            사용자에게 도움이 되는 서비스를 만드는 것을 좋아합니다.
+            새로운 기술을 배우고 실제 프로젝트에 적용하는 과정에서
+            큰 즐거움을 느낍니다.
+        </p>
+    </div>
+</section>
+
+<section>
+    <div class="card">
+        <h2>🛠 기술 스택</h2>
+
+        <div class="skills">
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">JavaScript</div>
+            <div class="skill">Python</div>
+            <div class="skill">AI</div>
+            <div class="skill">Machine Learning</div>
+            <div class="skill">React</div>
+            <div class="skill">Node.js</div>
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class="card">
+        <h2>🚀 프로젝트</h2>
+
+        <div class="project">
+            <h3>감정 분석 AI</h3>
+            <p>
+                한국어 문장을 분석하여 긍정/부정을 판별하고
+                확률을 계산하는 인공지능 시스템 개발.
+            </p>
+        </div>
+
+        <div class="project">
+            <h3>스마트 학습 플랫폼</h3>
+            <p>
+                학생들의 학습 데이터를 분석하여 맞춤형 학습
+                콘텐츠를 추천하는 웹 서비스 제작.
+            </p>
+        </div>
+
+        <div class="project">
+            <h3>실시간 게임 프로젝트</h3>
+            <p>
+                다양한 스테이지와 보스전을 갖춘
+                브라우저 기반 액션 게임 개발.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class="card">
+        <h2>📧 연락처</h2>
+
+        <p>
+            Email :
+            <a href="mailto:md25055@myunduk.hs.kr">
+                md25055@myunduk.hs.kr
+            </a>
+        </p>
+
+        <br>
+
+        <p>
+            협업 및 프로젝트 문의를 환영합니다.
+        </p>
+    </div>
+</section>
+
+<footer>
+    © 2026 김태민 Portfolio. All Rights Reserved.
+</footer>
+
+</body>
+</html>
